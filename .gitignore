@@ -6,3 +6,4 @@ __pycache__/
 chat_ids.json
 files.zip
 .claude/
+!docs/images/*.png
